@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    padding:50px 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+h1{
+    color:white;
+    margin-bottom:20px;
+    font-size:40px;
+    font-weight:700;
+}
+
+#summary{
+    background:white;
+    width:100%;
+    max-width:850px;
+    padding:18px;
+    border-radius:15px;
+    text-align:center;
+    font-size:18px;
+    font-weight:600;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    margin-bottom:25px;
+}
+
+form{
+    width:100%;
+    max-width:850px;
+    display:flex;
+    gap:15px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+    padding:25px;
+    border-radius:18px;
+    margin-bottom:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+form input{
+    flex:1;
+    padding:15px 18px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+form input:focus{
+    transform:scale(1.03);
+    box-shadow:0 0 0 4px rgba(102,126,234,.3);
+}
+
+form button{
+    border:none;
+    padding:15px 28px;
+    border-radius:12px;
+    background:#4f46e5;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+form button:hover{
+    background:#312e81;
+    transform:translateY(-3px);
+}
+
+#emptyMessage{
+    color:white;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+#bookList{
+    width:100%;
+    max-width:850px;
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+#bookList li{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    display:grid;
+    grid-template-columns:1fr auto auto;
+    grid-template-rows:auto auto;
+    gap:12px 20px;
+    align-items:center;
+    box-shadow:0 12px 35px rgba(0,0,0,.12);
+    transition:.35s;
+}
+
+#bookList li:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 45px rgba(0,0,0,.2);
+}
+
+#bookList h3{
+    font-size:24px;
+    color:#222;
+}
+
+#bookList p{
+    color:#777;
+    grid-column:1;
+}
+
+#bookList input[type="checkbox"]{
+    width:24px;
+    height:24px;
+    cursor:pointer;
+    accent-color:#22c55e;
+}
+
+#bookList button{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+#bookList button:hover{
+    background:#dc2626;
+    transform:scale(1.05);
+}
+
+.finished{
+    opacity:.75;
+    background:#ecfdf5 !important;
+    border-left:8px solid #22c55e;
+}
+
+.finished h3{
+    text-decoration:line-through;
+    color:#777;
+}
+
+.finished p{
+    color:#999;
+}
+
+@media(max-width:700px){
+
+    form{
+        flex-direction:column;
+    }
+
+    #bookList li{
+        grid-template-columns:1fr;
+    }
+
+    #bookList button{
+        width:100%;
+    }
+
+    #bookList input{
+        justify-self:start;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+}

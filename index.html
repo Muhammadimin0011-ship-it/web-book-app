@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Book Shelf</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📚 My Book Shelf</h1>
+
+        <p id="summary">Total: 0 | Finished: 0 | To read: 0</p>
+
+        <form id="bookForm">
+
+            <input
+                type="text"
+                id="titleInput"
+                placeholder="Book Title"
+                required
+            >
+
+            <input
+                type="text"
+                id="authorInput"
+                placeholder="Author"
+                required
+            >
+
+            <button type="submit">
+                Add Book
+            </button>
+
+        </form>
+
+        <p id="emptyMessage">
+            📚 Your shelf is empty. Add your first book.
+        </p>
+
+        <ul id="bookList"></ul>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
