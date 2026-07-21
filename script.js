@@ -98,7 +98,6 @@ function renderBooks() {
         li.append(author);
         li.append(checkbox);
         li.append(deleteBtn);
-
         bookList.append(li);
 
     }
@@ -116,30 +115,24 @@ function updateSummary() {
 
     const toRead = total - finished;
 
-    summary.textContent =
-        `📚 Total: ${total} | ✅ Finished: ${finished} | 📖 To Read: ${toRead}`;
+    summary.textContent =`📚 Total: ${total} | ✅ Finished: ${finished} | 📖 To Read: ${toRead}`;
 
 }
 
 function checkEmpty() {
 
-    emptyMessage.style.display =
-        books.length === 0 ? "block" : "none";
+    emptyMessage.style.display = books.length === 0 ? "block" : "none";
 
 }
 
-form.addEventListener("submit", (e) => {
-
-    e.preventDefault();
-
+function add() {
     const title = titleInput.value.trim();
     const author = authorInput.value.trim();
 
-    if (!title || !author) return;
 
     books.push({
 
-        id: Date.now(),
+        id,
 
         title,
 
@@ -148,11 +141,9 @@ form.addEventListener("submit", (e) => {
         finished: false
 
     });
-
-    form.reset();
-
     renderBooks();
+}
 
-});
+
 
 renderBooks();
